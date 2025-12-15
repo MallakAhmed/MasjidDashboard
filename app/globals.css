@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lato:wght@400;700&display=swap');
+
+:root { --font-key: 0.6vi; --font-value: 0.5vi; }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0; padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  background: #020617; color: white;
+  overflow-x: hidden; overflow-y: hidden;
+}
+
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@keyframes fadeInLeft { from { opacity: 0; transform: translateX(-2vw); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(2vw); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInScale { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+@keyframes slideInLeft { 
+  from { opacity: 0; transform: translateX(-100%); } 
+  to { opacity: 1; transform: translateX(0); } 
+}
+@keyframes slideInRight { 
+  from { opacity: 0; transform: translateX(100%); } 
+  to { opacity: 1; transform: translateX(0); } 
+}
+@keyframes slideInBottom { 
+  from { opacity: 0; transform: translateY(100%); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+.animate-fade-in-left { animation: fadeInLeft 0.8s ease-out forwards; }
+.animate-fade-in-right { animation: fadeInRight 0.8s ease-out forwards; }
+.animate-fade-in-scale { animation: fadeInScale 0.8s ease-out forwards; }
+.animate-on-mount { opacity: 0; }
+
+.animate-slide-in-left { 
+  animation: slideInLeft 1s ease-out forwards;
+  animation-delay: 1s;
+  opacity: 0;
+}
+.animate-slide-in-right { 
+  animation: slideInRight 1s ease-out forwards;
+  animation-delay: 1.2s;
+  opacity: 0;
+}
+.animate-slide-in-bottom { 
+  animation: slideInBottom 1s ease-out forwards;
+  animation-delay: 1.4s;
+  opacity: 0;
+}
+
+.text-key { font-family: Arial, sans-serif; font-size: 0.55vi; letter-spacing: 0.02vi; }
+.text-keyS { font-family: Arial, sans-serif; font-size: 0.5vi; letter-spacing: 0.02vi; }
+.text-value { font-family: Arial, sans-serif; font-size: 0.45vi; letter-spacing: 0.01vi; }
+
+.text-data { font-size: 0.5vi; }
+
+@keyframes fillWave { 0% { background-position-x: 0; } 100% { background-position-x: 200%; } }
